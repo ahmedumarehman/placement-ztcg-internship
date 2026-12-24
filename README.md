@@ -1,17 +1,38 @@
-## Synthetic Security Telemetry
+# Cloud Security & DevSecOps Internship
 
-The Python generator creates five types of events:
+## Week 1 – Security Repository & Secret Scanner
 
-| Event          | Description                            |
-| -------------- | -------------------------------------- |
-| login_success  | Successful authentication              |
-| login_failure  | Failed authentication                  |
-| idor_attempt   | Simulated unauthorized resource access |
-| api_request    | Normal API activity                    |
-| api_rate_limit | Blocked API request                    |
+This project establishes a security-focused repository with automated
+secret detection, security documentation, and synthetic authentication
+and API telemetry generation.
 
-### Generate Logs
+## Project Objectives
 
-```powershell
-python -m scripts.generate_logs --output artifacts/auth_api_security.jsonl --seed 2026 --count 100
-```
+- Prevent accidental exposure of secrets and credentials.
+- Scan repository changes using Gitleaks.
+- Automate secret scanning through GitHub Actions.
+- Generate realistic synthetic authentication and API security events.
+- Validate log generation using automated unit tests.
+
+## Project Structure
+
+```text
+placement-ztcg-internship/
+│
+├── .github/
+│   └── workflows/
+│       └── secret-scan.yml
+│
+├── artifacts/
+│   └── (generated logs - ignored by Git)
+│
+├── scripts/
+│   └── generate_logs.py
+│
+├── tests/
+│   └── test_generate_logs.py
+│
+├── .gitignore
+├── .gitleaks.toml
+├── README.md
+└── SECURITY.md
