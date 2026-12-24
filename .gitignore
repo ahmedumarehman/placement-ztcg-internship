@@ -1,0 +1,51 @@
+# Environment files and local configuration
+.env
+.env.*
+!.env.example
+*.local
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+
+# Cloud and CLI credentials
+.aws/
+.azure/
+.gcloud/
+.kube/
+.config/gcloud/
+
+# Python
+__pycache__/
+*.py[cod]
+*.venv/
+venv/
+ENV/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDEs and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and generated local data
+*.log
+*.csv
+*.jsonl
+!tests/fixtures/*.jsonl
+
+# Build and package artifacts
+dist/
+build/
+*.egg-info/
