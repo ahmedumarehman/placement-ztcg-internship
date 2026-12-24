@@ -1,0 +1,49 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+
+# Cloud credentials
+.aws/
+.azure/
+.gcloud/
+.kube/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated logs and data
+*.log
+*.csv
+*.jsonl
+!tests/fixtures/*.jsonl
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
