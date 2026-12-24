@@ -1,0 +1,7 @@
+title = "placement-ztcg-internship secret scanning"
+
+[extend]
+useDefault = true
+
+# Add project-specific rules here only when justified by a documented
+# secret format. The upstream default rules remain enabled.
