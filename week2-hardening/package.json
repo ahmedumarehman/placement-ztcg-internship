@@ -1,0 +1,10 @@
+
+{
+  "name": "week2-hardened-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloud Security DevSecOps hardening lab",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

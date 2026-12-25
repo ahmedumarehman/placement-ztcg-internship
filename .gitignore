@@ -47,3 +47,6 @@ Thumbs.db
 dist/
 build/
 *.egg-info/
+
+# Local TLS certificates
+week2-hardening/certs/*.pem
