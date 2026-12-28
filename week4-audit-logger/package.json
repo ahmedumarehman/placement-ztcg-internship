@@ -1,0 +1,13 @@
+{
+  "name": "week4-audit-logger",
+  "version": "1.0.0",
+  "description": "SHA-256 hash-chained security audit logger with tamper detection",
+  "main": "auditLogger.js",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "verify": "node verify.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
