@@ -42,6 +42,7 @@ Thumbs.db
 *.csv
 *.jsonl
 !tests/fixtures/*.jsonl
+week6-security-demo/logs/
 
 # Build artifacts
 dist/
