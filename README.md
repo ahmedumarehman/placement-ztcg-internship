@@ -1,56 +1,71 @@
-
 # Cloud Security & DevSecOps Internship
 
-**Placement.pk | Six-Week Virtual Internship**
+## Placement.pk – Six-Week Virtual Internship
 
-A practical Cloud Security and DevSecOps project covering secure software development, infrastructure hardening, automated security testing, access control, audit logging, and incident response.
+This repository contains the practical work completed during the six-week Cloud Security & DevSecOps Virtual Internship at Placement.pk.
 
-## Project Objectives
+The project focused on implementing security controls, automating security testing, hardening application infrastructure, and demonstrating secure application behaviour.
 
-- Implement security controls throughout the software development lifecycle.
-- Secure application infrastructure using Docker and Nginx.
-- Automate security scanning through GitHub Actions.
-- Protect APIs using rate limiting and access control.
-- Implement tamper-evident audit logging.
-- Develop automated security regression tests.
-- Practice security incident investigation and response.
+## Weekly Reports
 
-## Weekly Progress
-
-| Week | Focus Area | Documentation |
+| Week | Topic | Detailed Report |
 |---|---|---|
-| 1 | Threat Modeling & Secret Hygiene | [Week 1 Report](docs/week1-threat-modeling-secret-hygiene.md) |
-| 2 | Log Hunting & Server Hardening | [Week 2 Report](docs/week2-log-hunting-server-hardening.md) |
-| 3 | CI/CD Security & API Rate Limiting | [Week 3 Report](docs/week3-cicd-security-api-rate-limiting.md) |
-| 4 | Access Policies, Audit Logs & Backups | [Week 4 Report](docs/week4-access-policies-audit-logs-backups.md) |
-| 5 | Security Tests & Incident Drills | [Week 5 Report](docs/week5-security-tests-incident-drills.md) |
-| 6 | Final Hardened Release & Walkthrough | [Week 6 Report](docs/week6-final-hardened-release.md) |
+| Week 1 | Threat Modeling & Secret Hygiene | [Week 1 Report](docs/week1-threat-modeling-secret-hygiene.md) |
+| Week 2 | Log Hunting & Server Hardening | [Week 2 Report](docs/week2-log-hunting-server-hardening.md) |
+| Week 3 | CI/CD Security & API Rate Limiting | [Week 3 Report](docs/week3-cicd-security-api-rate-limiting.md) |
+| Week 4 | Access Policies, Audit Logs & Backups | [Week 4 Report](docs/week4-access-policies-audit-logs-backups.md) |
+| Week 5 | Security Tests & Incident Drills | [Week 5 Report](docs/week5-security-tests-incident-drills.md) |
+| Week 6 | Final Hardened Release & Security Walkthrough | [Week 6 Report](docs/week6-final-hardened-release.md) |
 
-## Technologies & Tools
+## Key Technologies
 
-- **Languages:** Python, JavaScript, Node.js
-- **Infrastructure:** Linux, Docker, Docker Compose, Nginx
-- **DevSecOps:** Git, GitHub Actions, Gitleaks, Semgrep
-- **Security:** OWASP, RBAC, BOLA/IDOR Prevention, API Rate Limiting
-- **Cryptography:** SHA-256, Ed25519, TLS
-- **Testing:** Node.js Test Runner, Automated Security Regression Testing
+- Python
+- JavaScript / Node.js
+- Docker
+- Docker Compose
+- Nginx
+- Git and GitHub
+- GitHub Actions
+- Gitleaks
+- Semgrep
+- NPM Audit
+- SHA-256
 
 ## Key Achievements
 
-- Developed 28 automated security regression tests with 100% passing results.
-- Integrated four security checks into GitHub Actions.
-- Implemented API access control, rate limiting and audit integrity verification.
-- Successfully demonstrated detection of audit-log tampering.
-- Published final project release `v1.0.0`.
+- Configured automated secret detection.
+- Implemented Docker and Nginx hardening.
+- Configured HTTPS and security headers.
+- Integrated automated security checks into CI/CD.
+- Developed a tamper-evident audit logger.
+- Implemented and tested application security controls.
+- Completed 28 automated security regression tests.
+- Built an integrated security demonstration application.
+- Verified four successful CI security jobs.
+- Created the final release tag `v1.0.0`.
 
 ## Internship Performance
 
-- **Performance Rating:** Outstanding – 91.9%
-- **Technical Exit Viva:** 80/100
-- **Duration:** Six Weeks
+| Assessment | Result |
+|---|---:|
+| Overall Performance | 91.9% – Outstanding |
+| Technical Exit Viva | 80/100 |
+| Internship Duration | 6 Weeks |
 
-## Project Links
+## Final Demonstration
 
-- [GitHub Repository](https://github.com/ahmedumarehman/placement-ztcg-internship)
-- [Internship Portfolio](https://placement.pk/internship-portfolio/849)
-- [Final Release – v1.0.0](https://github.com/ahmedumarehman/placement-ztcg-internship/tree/v1.0.0)
+The final application demonstrates resource authorization, rate limiting, certificate issuance restrictions, and audit-log integrity verification.
+
+**Note:** This is an educational security project. Its demonstration authentication and rate-limiting mechanisms have documented limitations and should not be considered production-ready.
+
+## Repository
+
+[GitHub Repository](https://github.com/ahmedumarehman/placement-ztcg-internship)
+
+[Placement.pk Internship Portfolio](https://placement.pk/internship-portfolio/849)
+
+## Release
+
+**Version:** `v1.0.0`
+
+**Final Commit:** `caaeb02`
